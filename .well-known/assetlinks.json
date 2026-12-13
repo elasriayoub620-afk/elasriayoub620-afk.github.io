@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.elasriayoub620_afk.twa",
+        "sha256_cert_fingerprints": ["60:23:0F:47:8A:2E:2B:F4:28:40:62:F4:20:D4:CE:20:11:DA:75:7E:FC:C2:F3:63:51:A3:5E:EE:F0:2C:16:C7"]
+      }
+    }]
